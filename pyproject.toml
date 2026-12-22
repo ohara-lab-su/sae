@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "structure-analysis-environment"
-version = "0.1.4"
+version = "0.1.5"
 
 description = "Python toolkit for atomistic structure conversion, analysis, and visualization across VASP, RMC, FDMNES, WIEN2k, and other simulation formats."
 readme = "README.md"
@@ -15,6 +15,8 @@ authors = [
 ]
 
 dependencies = [
+    # modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
+    "importlib-metadata>=4.0; python_version < '3.8'",
     "xlogger-py>=0.3.0",
     #
     "numpy",
