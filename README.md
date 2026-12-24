@@ -450,3 +450,7 @@ I consider it important to develop analysis and structure-building tools that ar
 With ASE already available, the main opportunities for originality and usefulness in this kind of project are probably <b>support for less-common calculation codes</b>, <b>original analysis functions</b>, and <b>better GUI functionality</b>. I expect to continue expanding the first two, including original implementations. I will add GUI functionality when necessary, but it will probably remain relatively minimal. Partly as a hobby, I am also developing cross-platform interfaces with wxPython and wxWidgets, including native GUIs in C++ as well as Python.
 
 How much effort goes into each area remains to be seen. Unfortunately, I may be moving away from work involving numerical calculations for a while, so development may not progress very quickly.
+
+## Author
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)

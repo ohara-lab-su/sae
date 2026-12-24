@@ -607,3 +607,6 @@ Pythonのみならず、C++などのネイティブなGUIも含めて開発は�
 
 結局、どれに時間と力を注ぎこむのかは今後次第です。ただ残念ながら、しばらく計算をする仕事からは離れそうなので、あまり開発は進められない気もします。
 
+## 作者
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
