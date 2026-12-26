@@ -161,20 +161,22 @@ Likewise, FDMNES separates input structures (`sae/fdmnes/inp.py`), input generat
 
 Shared coordinate transformations have been grouped into `CoordinateTransforms`, supercell operations into `SupercellOperations`, the periodic table into `ElementTable`, and text-file reading into `TextFiles`. Former standalone functions are used as methods of these classes. Their implementations reside in the respective modules; this is not a mechanism for calling into the old source tree. The existing approach of loading structures or calculation results and then transforming, analyzing, and generating data from them remains unchanged.
 
-For more detail on the layout, see the [implementation map](docs/implementation-map.json), [class bindings](docs/class-bindings.json), and [design documentation](docs/design.md).
-
 ### Usage Examples and Samples
 
 [examples/vasp_conversion.py](examples/vasp_conversion.py) demonstrates VASP structure conversion, while [examples/fdmnes_input.py](examples/fdmnes_input.py) demonstrates FDMNES input generation. Small practical scripts from earlier versions, including their comments, are retained in [examples/legacy](examples/legacy/README.md). They may be useful as starting points for scripts that users adapt to their own requirements.
 
 Whereas `examples/` contains code usage examples, `src/sae/sample_input/` contains sample calculation data and related files. Reference values saved for testing are stored in `tests/golden/`.
 
-The individual functions are not described exhaustively here. In practice, they can also be accessed through the tools built on this framework. End users performing ordinary calculations and analyses should begin with the tools described below.
+## Calculation and analysis commands
 
+For routine calculations and analysis, use the commands in `src/sae/commands/`.
+The `script-files` list under `[tool.setuptools]` in `pyproject.toml` contains
+the 197 executable scripts registered at installation. The commands call
+the corresponding calculation-code classes in `sae`.
 
-## Tools Built on the Framework
-
-The tools are located in `src/sae/commands` and are registered as executable scripts during installation. In version 0.1.0, the classes called internally have been connected to the new namespaces. For the 197 commands actually included, consult the [command list](docs/commands.md) and `pyproject.toml`. The descriptions below also include older development plans and historical support status, so they do not necessarily match the current inventory. Legacy scripts whose names contain `BUG` also remain.
+The tool notes include the origins of command names and details from earlier
+versions. Use `script-files` to check which names are installed. This list
+includes legacy scripts with `BUG` in their filenames.
 
 ### Basic Conventions
 
